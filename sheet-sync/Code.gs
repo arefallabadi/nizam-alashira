@@ -57,7 +57,7 @@ function importMembers() {
     } else noKey.push(num + ' ' + name);
     count++;
   }
-  fsSet('meta/counters', { lastNumber: maxNum });
+  fsSet('meta/counters', { lastNumber: Math.max(11, maxNum) });   // 0001–0011 محجوزة للقيادة
   // إعدادات أولية إن لم تكن موجودة
   if (!fsGet('settings/main')) {
     fsSet('settings/main', {
