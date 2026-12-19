@@ -183,7 +183,7 @@ import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, createUserWith
 import { getFirestore, doc, getDoc, getDocs, setDoc, addDoc, updateDoc, deleteDoc, collection, query, where,
   orderBy, limit, serverTimestamp, runTransaction, writeBatch }
   from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
-import { FIREBASE_CONFIG } from "./config.js";
+import { FIREBASE_CONFIG } from "./config.js?v=2";
 
 if(!FIREBASE_CONFIG.apiKey || FIREBASE_CONFIG.apiKey.startsWith("ضع")){
   document.body.innerHTML='<div style="padding:40px;font-family:Cairo,sans-serif;direction:rtl"><h2>نظام العشيرة</h2><p>لم يُربط الموقع بمشروع Firebase بعد. اتبع الخطوات في ملف SETUP.md ثم ضع الإعدادات في config.js.</p></div>';
