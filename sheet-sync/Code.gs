@@ -10,7 +10,7 @@
  *   setupTrigger()   ← مرة واحدة: يشغّل syncToSheet تلقائياً كل 15 دقيقة.
  */
 
-const PROJECT_ID = 'ضع_هنا_معرّف_مشروع_Firebase';   // مثل: nizam-alashira
+const PROJECT_ID = 'nizam-alashira';
 const MEMBERS_TAB = 'الأعضاء';
 const TZ = 'Asia/Amman';
 
